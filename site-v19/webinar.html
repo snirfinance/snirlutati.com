@@ -3,142 +3,343 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>בדיקת קרן פנסיה | שניר לוטטי</title>
+<title>וובינר: 10–15 שנה לפרישה | שניר לוטטי</title>
+<meta name="description" content="וובינר סגור בזום, ללא עלות: מה עוד אפשר לתקן בפנסיה ובהשתלמות כשנשארו 10–15 שנה לפרישה. רביעי 16.12, 20:30.">
 <meta name="robots" content="noindex">
+<meta property="og:title" content="נשארו לך 10–15 שנה לפרישה? וובינר סגור, 16.12">
+<meta property="og:image" content="https://snirlutati.com/assets/og-share.png">
+<meta name="theme-color" content="#1E3A2F">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --forest:#1E3A2F; --paper:#FBF9F4; --ivory:#F6F1E6; --champagne:#C8B48C;
-  --ink:#1B211E; --muted:#56605A; --line:#E2DACB; --field:#FFFFFF;
+  --forest:#1E3A2F; --forest-soft:#2C4F41; --forest-deep:#152A22;
+  --ivory:#F5F1E6; --paper:#FBFAF5; --champagne:#C9B48A; --champagne-ink:#7A6338;
+  --ink:#18201C; --text:#2A332E; --muted:#3F4943; --line:#E3DCCB; --on-dark:#D9D2BF;
   --serif:"Frank Ruhl Libre", Georgia, serif; --sans:"Assistant", Arial, sans-serif;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){color-scheme:dark; --paper:#121A16; --ivory:#18231D; --ink:#EEE8DC; --muted:#AEB7AF; --line:#2C3A32; --field:#1C2922}
-}
-:root[data-theme="dark"]{color-scheme:dark; --paper:#121A16; --ivory:#18231D; --ink:#EEE8DC; --muted:#AEB7AF; --line:#2C3A32; --field:#1C2922}
-*,*::before,*::after{box-sizing:inherit}
-html,body{min-height:100%}
-body{margin:0; background:var(--ivory); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.skip{position:absolute; right:-9999px; top:0; background:var(--ivory); color:var(--forest); padding:12px 20px; z-index:10; font-weight:700}
+.skip:focus{right:16px}
+.pnote{font-size:13.5px; line-height:1.55; color:var(--muted); background:var(--ivory); border-radius:8px; padding:12px 14px; margin:0 0 16px}
+.pnote a{color:var(--forest)}
+.consent + .consent{margin-top:-8px}
+footer .links{display:flex; flex-wrap:wrap; justify-content:center; gap:6px 18px; margin-top:10px}
+footer .disc{max-width:46em; margin:12px auto 0; font-size:13px; opacity:.9}
+body{margin:0; background:var(--paper); color:var(--text); font-family:var(--sans); font-size:18px; line-height:1.65; -webkit-font-smoothing:antialiased; padding-bottom:env(safe-area-inset-bottom,0px)}
 :focus-visible{outline:3px solid var(--champagne); outline-offset:3px}
+img{max-width:100%; height:auto; display:block}
+h1,h2,h3{font-family:var(--serif); color:var(--forest); line-height:1.2; margin:0}
+h2{font-size:clamp(28px,5vw,40px); margin-bottom:18px}
+h3{font-size:22px; margin-bottom:6px}
+p{margin:0 0 14px}
+.wrap{max-width:1040px; margin:0 auto; padding:0 22px}
+.narrow{max-width:720px}
+section{padding:72px 0}
+.btn{display:inline-flex; align-items:center; justify-content:center; min-height:56px; padding:0 34px; border-radius:999px; background:var(--champagne); color:var(--forest-deep); font:800 19px var(--sans); text-decoration:none; border:0; cursor:pointer}
+.btn:hover{background:#D6C49E}
+.btn.dark{background:var(--forest); color:var(--ivory)}
+.btn.dark:hover{background:var(--forest-soft)}
+.center{text-align:center}
 
-.top{background:var(--forest); color:#F6F1E6; text-align:center; padding:36px 20px 96px}
-.top .brand{font-family:var(--serif); font-weight:700; font-size:20px}
-.top .partner{display:block; font-size:14px; color:#C9CFC6; margin-top:2px}
-.top h1{font-family:var(--serif); font-weight:900; font-size:clamp(30px,6vw,44px); line-height:1.15; margin:28px auto 12px; max-width:15em}
-.top p{margin:0 auto; max-width:30em; color:#D9D3C4; font-size:18px}
+/* hero */
+.hero{background:var(--forest); color:var(--ivory); padding:0; overflow:hidden; padding-top:env(safe-area-inset-top,0px)}
+.callout{background:var(--champagne); color:var(--forest-deep); text-align:center; font-weight:800; font-size:17px; padding:10px 16px}
+.hero-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:end}
+.hero-text{padding:48px 0 64px}
+.brand{display:flex; align-items:center; gap:10px; font-family:var(--serif); font-weight:700; font-size:21px; margin-bottom:36px}
+.brand img{width:34px; height:34px}
+.chip{display:inline-flex; align-items:center; gap:10px; background:var(--ivory); color:var(--forest-deep); border-radius:10px; padding:8px 16px; font-weight:800; font-size:17px; margin-bottom:22px}
+.chip svg{flex:none}
+.hero h1{color:var(--ivory); font-weight:900; font-size:clamp(42px,8vw,76px); line-height:1.05; margin-bottom:18px}
+.hero h1 span{color:var(--champagne)}
+.hero .lead{font-size:clamp(20px,2.6vw,24px); color:var(--on-dark); max-width:28em; margin-bottom:26px}
+.when{display:flex; flex-wrap:wrap; gap:8px 22px; font-weight:700; color:var(--ivory); margin-bottom:30px; font-size:18px}
+.when span::before{content:"•"; color:var(--champagne); margin-left:8px}
+.when span:first-child::before{content:none}
+.hero-photo{align-self:end; position:relative}
+.hero-photo::before{content:""; position:absolute; inset:auto -40px -120px -40px; height:80%; border-radius:50%; background:var(--forest-soft)}
+.hero-photo img{position:relative; width:100%; max-width:420px; margin-inline:auto}
 
-.card{background:var(--paper); max-width:520px; margin:-64px auto 0; border-radius:10px; padding:32px 28px; position:relative; box-shadow:0 1px 0 var(--line)}
+/* trust strip */
+.trust{background:var(--forest-deep); color:var(--on-dark); padding:18px 0}
+.trust ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 34px; font-size:16px; font-weight:600}
+.trust strong{color:var(--champagne)}
+
+/* problem */
+.scenes{display:grid; gap:12px; margin:22px 0 26px}
+.scene{background:var(--ivory); border-radius:10px; padding:16px 20px; color:var(--ink)}
+.turn{font-family:var(--serif); font-size:24px; color:var(--forest); font-weight:700; margin-top:8px}
+
+/* proof */
+.proof{background:var(--ivory)}
+.cards{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:26px 0 14px}
+.card{background:var(--paper); border-radius:12px; padding:26px 24px; border:1px solid var(--line)}
+.card .big{font-family:var(--serif); font-weight:900; font-size:clamp(40px,6vw,56px); color:var(--forest); line-height:1.05; margin:6px 0 8px}
+.card .big small{font-size:.45em; color:var(--muted); font-weight:700}
+.arrow{color:var(--champagne-ink)}
+.fine{font-size:14px; color:var(--muted)}
+
+/* agenda */
+.steps{display:grid; gap:14px; margin:26px 0 28px}
+.step{display:grid; grid-template-columns:64px 1fr; gap:16px; align-items:start; background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:20px}
+.num{font-family:var(--serif); font-weight:900; font-size:34px; color:var(--champagne-ink); line-height:1}
+.step p{margin:0; color:var(--muted)}
+.bonus{background:var(--forest); color:var(--ivory); border-radius:12px; padding:20px 24px; font-weight:600}
+.bonus strong{color:var(--champagne)}
+
+/* about */
+.about{background:var(--forest); color:var(--on-dark)}
+.about h2,.about h3{color:var(--ivory)}
+.about-grid{display:grid; grid-template-columns:.8fr 1.2fr; gap:44px; align-items:center}
+.about-photo img{border-radius:14px; width:100%; max-width:380px; margin-inline:auto}
+.facts{list-style:none; padding:0; margin:20px 0 0; display:grid; gap:10px}
+.facts li{display:flex; gap:12px; color:var(--ivory)}
+.facts li::before{content:""; flex:none; width:9px; height:9px; border-radius:50%; background:var(--champagne); margin-top:11px}
+
+/* principles */
+.princ{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:24px}
+.princ div{border-top:3px solid var(--champagne); padding-top:14px}
+.princ p{color:var(--muted); margin:0}
+
+/* faq */
+.faq{background:var(--ivory)}
+details{background:var(--paper); border-radius:10px; border:1px solid var(--line); margin-bottom:10px}
+summary{cursor:pointer; list-style:none; padding:18px 22px; font-weight:700; color:var(--forest); font-size:19px; display:flex; justify-content:space-between; gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+"; color:var(--champagne-ink); font-size:24px; line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 18px; margin:0; color:var(--muted)}
+
+/* form */
+.reg{background:var(--forest); color:var(--ivory)}
+.reg h2{color:var(--ivory)}
+.reg .sub{color:var(--on-dark); margin-bottom:26px}
+.formcard{background:var(--paper); color:var(--ink); max-width:560px; margin:0 auto; border-radius:14px; padding:30px 26px; text-align:right}
 .field{display:flex; flex-direction:column; gap:6px; margin-bottom:16px}
-.field label{font-weight:600; font-size:16px}
+.field label,.field legend{font-weight:700; font-size:16px; color:var(--ink)}
 .opt{font-weight:400; color:var(--muted)}
-.field input,.field select{font:inherit; color:var(--ink); background:var(--field); border:1px solid var(--line); border-radius:6px; padding:12px 14px; min-height:50px; width:100%}
-.field input:focus,.field select:focus{outline:none; border-color:var(--forest); box-shadow:0 0 0 3px rgba(200,180,140,.45)}
+.field input,.field select,.field textarea{font:inherit; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:8px; padding:12px 14px; min-height:50px; width:100%}
+.field textarea{min-height:84px; resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none; border-color:var(--forest); box-shadow:0 0 0 3px rgba(201,180,138,.45)}
 .ltr{direction:ltr; text-align:right}
 .consent{display:flex; gap:10px; align-items:flex-start; font-size:14px; color:var(--muted); margin:4px 0 20px}
 .consent input{width:22px; height:22px; margin-top:2px; flex:none; accent-color:var(--forest)}
-.btn{width:100%; min-height:54px; border:0; border-radius:6px; background:var(--forest); color:#F6F1E6; font:700 18px var(--sans); cursor:pointer}
-.btn:hover{background:#2A4D3F}
-.btn:disabled{opacity:.7; cursor:default}
-.err{color:#B4402F; font-size:15px; margin:10px 0 0; min-height:1em}
-.trust{display:flex; justify-content:center; flex-wrap:wrap; gap:6px 20px; font-size:14px; color:var(--muted); margin-top:16px}
-.thanks{display:none; text-align:center; padding:20px 0}
-.thanks h2{font-family:var(--serif); font-size:28px; margin:0 0 8px}
+.formcard .btn{width:100%; background:var(--forest); color:var(--ivory)}
+.formcard .btn:hover{background:var(--forest-soft)}
+.formcard .btn:disabled{opacity:.7; cursor:default}
+.err{color:#A03A2A; font-size:15px; margin:10px 0 0; min-height:1em}
+.thanks{display:none; text-align:center; padding:16px 0}
+.thanks h3{font-size:28px}
 .thanks p{color:var(--muted); margin:0}
-.card.done form{display:none}
-.card.done .thanks{display:block}
-.hidden{position:absolute; left:-9999px}
+.formcard.done form{display:none}
+.formcard.done .thanks{display:block}
+.hidden{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
 
-.about{max-width:520px; margin:28px auto 0; padding:0 24px; font-size:15px; color:var(--muted); text-align:center}
-footer{text-align:center; font-size:14px; color:var(--muted); padding:28px 20px 40px}
+footer{background:var(--forest-deep); color:var(--on-dark); text-align:center; font-size:14px; padding:26px 20px 34px}
 footer a{color:inherit}
+
+@media (max-width:820px){
+  section{padding:56px 0}
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero-text{padding:32px 0 8px}
+  .brand{margin-bottom:24px}
+  .hero-photo img{max-width:300px}
+  .cards,.princ{grid-template-columns:1fr}
+  .step{grid-template-columns:48px 1fr; padding:16px}
+  .about-photo{order:-1}
+  .btn{width:100%}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">דילוג לתוכן הראשי</a>
 
-<header class="top">
-  <div class="brand">שניר לוטטי</div>
-  <span class="partner">בשיתוף ידע שווה כסף</span>
-  <h1>רוצה לדעת מה באמת קורה בקרן הפנסיה שלך?</h1>
-  <p>השאר פרטים ואחזור אליך לשיחה קצרה. נקבע בדיקה של הקרן, בלי עלות ובלי התחייבות.</p>
+<header class="hero">
+  <div class="callout">וובינר סגור למי שצבר מעל מיליון ₪ בפנסיה, השתלמות וגמל</div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="brand"><img src="/assets/logo-mark-light.svg" alt="" width="34" height="34">שניר לוטטי</div>
+      <div class="chip"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-4v12l-6-4"/></svg>וובינר בזום · ללא עלות</div>
+      <h1>נשארו לך <span><span dir="ltr" style="unicode-bidi:isolate">10–15</span> שנה</span> לפרישה?</h1>
+      <p class="lead">זה החלון שבו עוד אפשר לתקן הרבה בפנסיה ובהשתלמות. בעוד חמש שנים, הרבה פחות.</p>
+      <div class="when"><span>רביעי, 16.12</span><span>20:30</span><span>45 דקות + שאלות</span></div>
+      <a class="btn" href="#register">שמרו לי מקום בוובינר</a>
+    </div>
+    <div class="hero-photo"><img src="/assets/snir.png" alt="שניר לוטטי" width="730" height="1000"></div>
+  </div>
 </header>
 
-<main>
-<div class="card" id="card">
-  <form name="webinar-pension" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="leadForm" novalidate>
-    <input type="hidden" name="form-name" value="webinar-pension">
-    <input type="hidden" name="source" value="וובינר ידע שווה כסף">
-    <p class="hidden"><label>לא למלא <input name="bot-field"></label></p>
-
-    <div class="field">
-      <label for="name">שם מלא</label>
-      <input id="name" name="name" type="text" autocomplete="name" required>
-    </div>
-    <div class="field">
-      <label for="phone">טלפון</label>
-      <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" class="ltr" required>
-    </div>
-    <div class="field">
-      <label for="email">אימייל <span class="opt">(לא חובה)</span></label>
-      <input id="email" name="email" type="email" autocomplete="email" class="ltr">
-    </div>
-    <div class="field">
-      <label for="calltime">מתי נוח לדבר?</label>
-      <select id="calltime" name="calltime">
-        <option>בוקר</option>
-        <option>צהריים</option>
-        <option>ערב</option>
-      </select>
-    </div>
-    <label class="consent">
-      <input type="checkbox" name="consent" id="consent" value="yes" required>
-      <span>אני מאשר/ת ששניר לוטטי יצור איתי קשר בנוגע לבדיקת הפנסיה שלי.</span>
-    </label>
-    <button class="btn" type="submit" id="submitBtn">אני רוצה שתחזור אליי</button>
-    <p class="err" id="err" role="alert"></p>
-    <div class="trust"><span>5.0 בגוגל, 20 ביקורות</span><span>חוזר תוך יום עסקים</span></div>
-  </form>
-  <div class="thanks" role="status" aria-live="polite">
-    <h2>תודה, קיבלתי</h2>
-    <p>אחזור אליך תוך יום עסקים אחד לתיאום.</p>
-  </div>
+<div class="trust">
+  <ul class="wrap">
+    <li><strong>5.0</strong> בגוגל, 20 ביקורות</li>
+    <li>לשעבר ראש צוות תביעות בחברת ביטוח גדולה</li>
+    <li>תואר בכלכלה ו-MBA</li>
+    <li>סוכן ביטוח פנסיוני מורשה</li>
+  </ul>
 </div>
 
-<p class="about">סוכן ביטוח ופנסיה עצמאי, לשעבר ראש צוות תביעות אובדן כושר עבודה בחברת ביטוח גדולה. B.A כלכלה ו-MBA.</p>
+<main id="main">
+<section>
+  <div class="wrap narrow">
+    <h2>יש לך מיליון שקל ויותר. מתי מישהו באמת בדק אותם?</h2>
+    <p>לא מישהו ששלח לך דוח. מישהו שישב, פתח את כל הקופות ושאל אם זה בנוי נכון בשבילך.</p>
+    <div class="scenes">
+      <div class="scene">הדוח השנתי מגיע. אתה מסתכל על השורה התחתונה, רואה שהמספר עלה, וסוגר.</div>
+      <div class="scene">החלפת שלושה-ארבעה מקומות עבודה. מכל אחד נשארה קופה. אתה לא בטוח כמה יש ואיפה.</div>
+      <div class="scene">אתה סומך על המעסיק. המעסיק סומך על רואה החשבון. אף אחד לא בודק.</div>
+    </div>
+    <p class="turn">זה לא כי לא אכפת לך. אתה פשוט עסוק.</p>
+    <p>ובגיל 50 פלוס, עם צבירה גדולה, כל החלטה קטנה שלא נבדקה הופכת לכסף גדול בפרישה.</p>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <div class="narrow" style="margin:0 auto">
+      <h2>כמה זה שווה בפועל?</h2>
+      <p>שני דברים שאני רואה אצל לקוחות שלי, מנהלים בכירים בגילאי <span dir="ltr" style="unicode-bidi:isolate">45–62</span>:</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>הקצבה הצפויה של לקוח אחד</h3>
+        <div class="big">10,000 <span class="arrow">←</span> 18,000 <small>₪ בחודש</small></div>
+        <p style="margin:0">הצפי לקצבה לפני הבדיקה, ואחרי שסידרנו את המבנה.</p>
+      </div>
+      <div class="card">
+        <h3>9 מתוך 20</h3>
+        <div class="big">9/20</div>
+        <p style="margin:0">מנהלים בכירים שבדקתי לא ידעו כמה יקבלו בפרישה. כולם הניחו שהמעסיק דואג לזה.</p>
+      </div>
+    </div>
+    <p class="fine center">מקרה אמיתי של לקוח. כל תיק שונה, וזו לא הבטחה לתוצאה.</p>
+    <p class="center" style="margin-top:22px"><a class="btn dark" href="#register">אני רוצה לדעת מה המצב אצלי</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2>מה נעשה בוובינר?</h2>
+    <p>45 דקות, בלי מילים גבוהות. תצא עם רשימה ברורה של מה לבדוק אצלך.</p>
+    <div class="steps">
+      <div class="step"><span class="num">01</span><div><h3>כמה הפנסיה שלך באמת תשלם</h3><p>הפער בין המשכורת היום לקצבה, ואיך מחשבים אותו בעצמך מהדוח.</p></div></div>
+      <div class="step"><span class="num">02</span><div><h3>צבירה גדולה, אבל בנויה נכון?</h3><p>דמי ניהול, מסלולי השקעה וקופות ישנות שנשכחו בדרך.</p></div></div>
+      <div class="step"><span class="num">03</span><div><h3>מה עושים עם ההשתלמות</h3><p>כשהפרישה מתקרבת, ההחלטות על קרן ההשתלמות משתנות.</p></div></div>
+      <div class="step"><span class="num">04</span><div><h3>מה אפשר לתקן רק עכשיו</h3><p>הדברים שבעוד חמש שנים כבר יהיה מאוחר לשנות.</p></div></div>
+    </div>
+    <div class="bonus"><strong>בסוף הוובינר:</strong> למי שירצה, אפשרות לבדיקה אישית של כל הקופות, ללא עלות.</div>
+  </div>
+</section>
+
+<section class="about" id="about-me">
+  <div class="wrap about-grid">
+    <div class="about-photo"><img src="/assets/snir-portrait.jpg" alt="שניר לוטטי" width="800" height="1000" loading="lazy"></div>
+    <div>
+      <h2>רגע, מי אני בכלל?</h2>
+      <p>אני שניר לוטטי. לפני שהפכתי לסוכן עצמאי, ניהלתי צוות תביעות אובדן כושר עבודה בחברת ביטוח גדולה. ישבתי בצד השני של השולחן, וראיתי שוב ושוב אנשים שגילו מאוחר מדי שהכסף לא היה בנוי כמו שחשבו.</p>
+      <p>היום אני עובד עם מנהלים בכירים שאין להם זמן לזה. אני בודק בשבילם את מה שאף אחד לא בודק.</p>
+      <ul class="facts">
+        <li>לשעבר ראש צוות תביעות אובדן כושר עבודה ונכות</li>
+        <li>תואר ראשון בכלכלה עם התמחות בביטוח, ותואר שני (MBA) ביזמות</li>
+        <li>קצין בצה"ל</li>
+        <li>סוכן ביטוח פנסיוני מורשה, רישיון L-00138141</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="center">איך אני עובד</h2>
+    <div class="princ">
+      <div><h3>קודם מבינים</h3><p>הוובינר נועד ללמד, לא למכור. תצא ממנו יודע יותר, גם אם לא נדבר שוב.</p></div>
+      <div><h3>אתה מחליט</h3><p>אין לחץ ואין התחייבות. בדיקה אישית רק למי שמבקש.</p></div>
+      <div><h3>שקיפות מלאה</h3><p>מראה לך את המספרים כמו שהם, כולל מה שעדיף להשאיר כמו שזה.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap narrow">
+    <h2>שאלות ותשובות</h2>
+    <details><summary>זה באמת ללא עלות?</summary><p>כן. גם הוובינר וגם הבדיקה האישית שאחריו, למי שירצה.</p></details>
+    <details><summary>צריך להכין משהו?</summary><p>לא חובה. אם יש לך דוח שנתי של הפנסיה בהישג יד, תוכל לעקוב איתו תוך כדי.</p></details>
+    <details><summary>ומה אם לא אוכל להגיע?</summary><p>כל מי שנרשם מקבל את ההקלטה בוואטסאפ אחרי הוובינר.</p></details>
+    <details><summary>זה מתאים גם לעצמאים?</summary><p>הוובינר בנוי בעיקר לשכירים, ובמיוחד לבעלי תפקידים בכירים. עצמאים מוזמנים, רק שחלק מהדברים אצלם עובדים אחרת.</p></details>
+    <details><summary>כמה זמן זה לוקח?</summary><p>45 דקות, ואחריהן זמן לשאלות למי שרוצה להישאר.</p></details>
+  </div>
+</section>
+
+<section class="reg center" id="register">
+  <div class="wrap">
+    <h2>הוובינר הקרוב: רביעי, 16.12, בשעה 20:30</h2>
+    <p class="sub">מספר המקומות מוגבל. קישור לזום יישלח אליך בוואטסאפ.</p>
+    <div class="formcard" id="card">
+      <form name="webinar-1612" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="leadForm" novalidate>
+        <input type="hidden" name="form-name" value="webinar-1612">
+        <input type="hidden" name="source" value="וובינר 16.12 – 10-15 שנה לפרישה">
+        <p class="hidden"><label>לא למלא <input name="bot-field"></label></p>
+        <div class="field"><label for="name">שם מלא</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="phone">טלפון (לשליחת הקישור בוואטסאפ)</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" class="ltr" required></div>
+        <div class="field"><label for="email">אימייל <span class="opt">(לא חובה)</span></label><input id="email" name="email" type="email" autocomplete="email" class="ltr"></div>
+        <div class="field"><label for="years">כמה שנים נשארו לך לפרישה?</label>
+          <select id="years" name="years" required>
+            <option value="">בחר</option><option>פחות מ-5</option><option value="5-10">בין 5 ל-10</option><option value="10-15">בין 10 ל-15</option><option>יותר מ-15</option>
+          </select></div>
+        <div class="field"><label for="status">מעמד</label>
+          <select id="status" name="status" required>
+            <option value="">בחר</option><option>שכיר</option><option>שכיר בתפקיד בכיר</option><option>עצמאי</option><option>בעל שליטה</option>
+          </select></div>
+        <div class="field"><label for="q">מה הכי חשוב לך לשמוע בוובינר? <span class="opt">(לא חובה)</span></label><textarea id="q" name="question"></textarea></div>
+        <p class="pnote" id="pnote"><strong>מי אוסף ולמה:</strong> שניר לוטטי, סוכן ביטוח פנסיוני (רישיון L-00138141). הפרטים משמשים לשליחת הקישור לזום, תזכורות וההקלטה, ואם תסמן זאת, גם לפנייה בנוגע לבדיקה אישית. אין חובה חוקית למסור אותם, אבל בלי טלפון לא אוכל לשלוח לך את הקישור. הפרטים נשמרים אצל ספקי השירות שלי (Netlify, Google ו-Surense), שחלקם עשויים לעבד מידע מחוץ לישראל, ולא מועברים לאף אחד אחר. אפשר לבקש לעיין בהם, לתקן או למחוק בכל עת. פרטים מלאים ב<a href="/privacy/#webinar">מדיניות הפרטיות</a>.</p>
+        <label class="consent"><input type="checkbox" name="consent" id="consent" value="yes" required aria-describedby="pnote"><span>קראתי את ההודעה ואני מאשר/ת לקבל את הקישור לוובינר, תזכורות וההקלטה בוואטסאפ ובמייל.</span></label>
+        <label class="consent"><input type="checkbox" name="marketing" id="marketing" value="yes"><span>אשמח גם שתפנה אליי לגבי בדיקה אישית של הפנסיה שלי. <span class="opt">(לא חובה, אפשר לבטל בכל עת)</span></span></label>
+        <button class="btn" type="submit" id="submitBtn">שמרו לי מקום</button>
+        <p class="err" id="err" role="alert" aria-live="assertive"></p>
+      </form>
+      <div class="thanks" role="status" aria-live="polite">
+        <h3>נרשמת, נתראה ב-16.12</h3>
+        <p>הקישור לזום יישלח אליך בוואטסאפ יום לפני, ועוד תזכורת שעה לפני.</p>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  רישיון L-00138141 | <a href="tel:0502440626">050-244-0626</a> | <a href="mailto:snir@snirl-ins.com">snir@snirl-ins.com</a>
+  <div>שניר לוטטי · סוכן ביטוח פנסיוני · רישיון L-00138141 · <a href="tel:+972502440626">050-244-0626</a> · <a href="mailto:snir@snirl-ins.com">snir@snirl-ins.com</a></div>
+  <nav class="links" aria-label="מידע משפטי"><a href="/accessibility/">הצהרת נגישות</a><a href="/privacy/">מדיניות פרטיות</a><a href="/terms/">תנאי שימוש</a><a href="/">לאתר הראשי</a></nav>
+  <p class="disc">התוכן בוובינר ובעמוד זה הוא מידע כללי ואינו ייעוץ פנסיוני, שיווק פנסיוני או ייעוץ השקעות המותאם לנתונים האישיים שלך. כל החלטה מחייבת בדיקה אישית מול בעל רישיון.</p>
 </footer>
 
 <script>
 (function(){
-  // הדבק כאן את כתובת ה-Web App של Google Apps Script
   var SHEET_URL='https://script.google.com/macros/s/AKfycbyx1AxislOh-zgde2VCvQl7unFNk__ueAK3AutP-8US3BqErWJlMGqbnEE0nHZn15J5zA/exec';
   var f=document.getElementById('leadForm'), card=document.getElementById('card'),
-      err=document.getElementById('err'), btn=document.getElementById('submitBtn');
+      err=document.getElementById('err'), btn=document.getElementById('submitBtn'), label=btn.textContent;
   f.addEventListener('submit',function(e){
     e.preventDefault(); err.textContent='';
     var ph=f.phone.value.replace(/\D/g,''), em=f.email.value.trim();
     if(!f.name.value.trim()) return fail('צריך למלא שם מלא.',f.name);
-    if(ph.length<9||ph.length>10) return fail('מספר הטלפון לא תקין. צריך 9–10 ספרות.',f.phone);
+    if(ph.length<9||ph.length>10) return fail('מספר הטלפון לא תקין. צריך 9 או 10 ספרות.',f.phone);
     if(em && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return fail('כתובת האימייל לא תקינה.',f.email);
-    if(!f.consent.checked) return fail('כדי שאוכל לחזור אליך, צריך לאשר יצירת קשר.',f.consent);
+    if(!f.years.value) return fail('בחר כמה שנים נשארו לפרישה.',f.years);
+    if(!f.status.value) return fail('בחר מעמד.',f.status);
+    if(!f.consent.checked) return fail('כדי שאוכל לשלוח לך את הקישור, צריך לסמן את תיבת האישור.',f.consent);
     btn.disabled=true; btn.textContent='שולח…';
     var body=new URLSearchParams(new FormData(f)).toString();
-    var toSheet=SHEET_URL.indexOf('http')===0
-      ? fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).catch(function(){})
-      : Promise.resolve();
+    var toSheet=fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).catch(function(){});
     var toNetlify=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body});
     Promise.all([toNetlify,toSheet])
     .then(function(r){ if(!r[0].ok) throw 0; card.classList.add('done'); })
-    .catch(function(){ btn.disabled=false; btn.textContent='אני רוצה שתחזור אליי';
-      err.textContent='הפרטים לא נשלחו. נסו שוב, או התקשרו ל-050-244-0626.'; });
+    .catch(function(){ btn.disabled=false; btn.textContent=label;
+      err.textContent='הפרטים לא נשלחו. נסו שוב, או שלחו וואטסאפ ל-050-244-0626.'; });
   });
-  function fail(m,el){ err.textContent=m; el.focus(); return false; }
+  function fail(m,el){ err.textContent=m; el.setAttribute('aria-invalid','true'); el.setAttribute('aria-describedby','err'); el.focus(); el.addEventListener('input',function c(){el.removeAttribute('aria-invalid'); el.removeEventListener('input',c);}); el.addEventListener('change',function c(){el.removeAttribute('aria-invalid'); el.removeEventListener('change',c);}); return false; }
 })();
 </script>
 </body>
