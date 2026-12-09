@@ -154,6 +154,19 @@ footer a{color:inherit}
   .about-photo{order:-1}
   .btn{width:100%}
 }
+
+/* cookie banner (from site.css) */
+.ck{position:fixed;bottom:0;right:0;left:0;z-index:200;background:var(--forest);color:var(--ivory);padding:16px 20px calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px rgba(0,0,0,.18)}
+.ck[hidden]{display:none}
+.ck-in{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap}
+.ck p{flex:1;min-width:240px;font-size:15px;line-height:1.6;color:var(--on-dark);margin:0}
+.ck p a{color:var(--champagne)}
+.ck-btns{display:flex;gap:10px}
+.ck button{font:700 15px var(--sans);border-radius:999px;padding:10px 22px;min-height:44px;cursor:pointer;border:1px solid var(--champagne)}
+.ck .ck-yes{background:var(--champagne);color:var(--ink)}
+.ck .ck-no{background:transparent;color:var(--ivory);border-color:rgba(245,241,230,.45)}
+@media (max-width:820px){.ck-btns{width:100%}.ck button{flex:1}}
+footer .ck-open{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
@@ -312,7 +325,7 @@ footer a{color:inherit}
 
 <footer>
   <div>שניר לוטטי · סוכן ביטוח פנסיוני · רישיון L-00138141 · <a href="tel:+972502440626">050-244-0626</a> · <a href="mailto:snir@snirl-ins.com">snir@snirl-ins.com</a></div>
-  <nav class="links" aria-label="מידע משפטי"><a href="/accessibility/">הצהרת נגישות</a><a href="/privacy/">מדיניות פרטיות</a><a href="/terms/">תנאי שימוש</a><a href="/">לאתר הראשי</a></nav>
+  <nav class="links" aria-label="מידע משפטי"><a href="/accessibility/">הצהרת נגישות</a><a href="/privacy/">מדיניות פרטיות</a><a href="/terms/">תנאי שימוש</a><button type="button" class="ck-open" data-ck-open>הגדרות עוגיות</button><a href="/">לאתר הראשי</a></nav>
   <p class="disc">התוכן בוובינר ובעמוד זה הוא מידע כללי ואינו ייעוץ פנסיוני, שיווק פנסיוני או ייעוץ השקעות המותאם לנתונים האישיים שלך. כל החלטה מחייבת בדיקה אישית מול בעל רישיון.</p>
 </footer>
 
@@ -335,12 +348,13 @@ footer a{color:inherit}
     var toSheet=fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).catch(function(){});
     var toNetlify=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body});
     Promise.all([toNetlify,toSheet])
-    .then(function(r){ if(!r[0].ok) throw 0; card.classList.add('done'); })
+    .then(function(r){ if(!r[0].ok) throw 0; card.classList.add('done'); if(window.SNL && typeof SNL.track==='function') SNL.track('Lead'); })
     .catch(function(){ btn.disabled=false; btn.textContent=label;
       err.textContent='הפרטים לא נשלחו. נסו שוב, או שלחו וואטסאפ ל-050-244-0626.'; });
   });
   function fail(m,el){ err.textContent=m; el.setAttribute('aria-invalid','true'); el.setAttribute('aria-describedby','err'); el.focus(); el.addEventListener('input',function c(){el.removeAttribute('aria-invalid'); el.removeEventListener('input',c);}); el.addEventListener('change',function c(){el.removeAttribute('aria-invalid'); el.removeEventListener('change',c);}); return false; }
 })();
 </script>
+<script src="/assets/site.js"></script>
 </body>
 </html>
